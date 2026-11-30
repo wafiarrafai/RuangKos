@@ -1,79 +1,98 @@
 # 🏠 RuangKos — Data Analysis & Dashboard
 
-**RuangKos** is a data analysis project designed to help university students find and compare accommodation and daily services around Grendeng, Purwokerto.
+A data analysis project designed to help university students compare boarding houses and daily services around Grendeng, Purwokerto.
 
-This project uses collected data to provide insights into prices, ratings, and recommendations across several categories, presented through an interactive Tableau dashboard.
+The project transforms collected data into useful information about prices, ratings, and recommendations through data analysis and Tableau visualization.
+
+---
+
+## 📊 Dashboard Preview
+
+![RuangKos Dashboard](images/dashboard-preview.png)
+
+---
 
 ## 🎯 Project Objectives
 
-- Collect and organize information about student accommodation and daily services.
-- Clean and validate the collected dataset.
-- Analyze price distributions and descriptive statistics.
-- Visualize data using Tableau.
-- Generate insights to support student decision-making.
+- Help students explore boarding houses and daily services around Grendeng.
+- Organize and validate collected data.
+- Analyze price and rating information.
+- Visualize data through an interactive Tableau dashboard.
+- Provide insights to support student decision-making.
 
-## 📊 Analysis Scope
+## 📌 Analysis Scope
 
-The project covers five categories:
+The project covers several categories of student needs:
 
-- Kos (boarding houses)
-- Food & Dining
-- Laundry
-- Print & Photocopy
-- Study & Hangout Places
+- 🏠 Boarding Houses (Kos)
+- 🍜 Food & Dining
+- 🧺 Laundry
+- 📄 Print & Photocopy
+- ☕ Study & Hangout Places
 
 ## 🛠️ Tools
 
-- Microsoft Excel — data collection, data cleaning, descriptive statistics
-- Tableau — interactive dashboard and data visualization
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Data collection, data cleaning, data validation, and descriptive statistics |
+| Tableau | Dashboard development and data visualization |
 
-## 📈 Analytical Methods
+## 🔍 Analysis Process
 
-- Data collection and validation
-- Data cleaning
-- Exploratory Data Analysis (EDA)
-- Descriptive statistics: mean, median, minimum, maximum, range, and standard deviation
-- Price segmentation: Budget, Mid, and Premium
-- Data visualization
-- Insight generation and recommendations
+1. **Data Collection** — Collecting information about boarding houses and daily services around Grendeng.
+2. **Data Cleaning & Validation** — Organizing data and checking data validity.
+3. **Exploratory Data Analysis (EDA)** — Exploring price, rating, and category information.
+4. **Descriptive Statistics** — Using mean, median, minimum, maximum, range, and standard deviation.
+5. **Data Visualization** — Developing a Tableau dashboard.
+6. **Insight & Recommendations** — Summarizing findings to support student decisions.
 
-## 💡 Key Insights
+## 💡 Key Findings
 
-- Boarding house options in the collected dataset include monthly prices of Rp600,000 and Rp900,000.
+- Boarding house options in the collected data included monthly prices of Rp600,000 and Rp900,000.
 - Laundry, food, study places, and printing services were compared using collected price and rating information.
-- Price segmentation was used to categorize options into Budget, Mid, and Premium.
-- Price comparisons should consider different service categories and units.
+- Price segmentation was explored using Budget, Mid, and Premium categories.
+- Price and rating can be used as initial comparison indicators, while location, facilities, and service quality should also be considered.
 
-## 📁 Repository Structure
+## 📈 Additional Analysis
 
-```text
-ruang-kos-data-analysis/
-├── README.md
-├── data/
-│   └── dataset_clean.csv
-├── dashboard/
-│   └── Dashboard RuangKos.twbx
-├── documentation/
-│   ├── project_report.pdf
-│   └── data_dictionary.md
-└── images/
-    └── dashboard_preview.png
-```
+The project also included an analysis of the RuangKos e-guide performance:
+
+| Metric | Result |
+|---|---:|
+| E-guide link clicks | 110 |
+| Sales page visits | 58 |
+| Transactions / Leads | 0 |
+| Click-to-visit conversion rate | 52.73% |
+| Visit-to-transaction conversion rate | 0% |
+
+These results were used to identify areas for further evaluation, including sales page clarity, product benefits, calls to action, and transaction accessibility.
 
 ## 👨‍💻 My Role
 
 **Data Analyst**
 
-My responsibilities included data collection, organizing and validating data, performing descriptive analysis, developing the Tableau dashboard, and preparing insights and recommendations based on the collected data.
+- Collected and organized data.
+- Performed data cleaning and validation.
+- Conducted descriptive analysis.
+- Developed data visualizations using Tableau.
+- Prepared insights and recommendations based on collected data.
+
+## 📂 Project Files
+
+| File | Description |
+|---|---|
+| `Dashboard RuangKos.twbx` | Tableau dashboard workbook |
+| `PROJECT SDS.xlsx` | Project dataset and data analysis |
+| `Laporan Final Project Kelompok 6 SDS.docx` | Final project report |
 
 ## 👥 Project Team
 
-RuangKos was developed collaboratively as part of the Soedirman Digital School Final Project.
+This project was developed collaboratively as part of the **Soedirman Digital School (SDS) Final Project**, Universitas Jenderal Soedirman.
 
-## 📌 Project Context
+## ⚠️ Disclaimer
 
-This project was developed as an educational project. Data and prices represent the information collected during the project and may change over time.
+This project was developed for educational purposes. Price and rating information represents the data collected during the project and may change over time.
 
 ---
 
-*Created as a Data Analyst portfolio project.*
+*Data Analysis Portfolio Project — 2026*
